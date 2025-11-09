@@ -1,0 +1,5 @@
+2025-11-02 | 01:13 |
+Completed Parts 1 and 2 of ...
+(Real Python)
+"Getting Started With Django: Building a Portfolio App"
+By Martin Breuss
